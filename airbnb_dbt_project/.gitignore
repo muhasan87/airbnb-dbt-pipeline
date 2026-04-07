@@ -1,0 +1,8 @@
+.vscode/
+logs/
+target/
+dbt_packages/
+.venv/
+__pycache__/
+*.pyc
+.env
