@@ -47,22 +47,22 @@ The project supports both a **One Big Table (OBT)** and a **Star Schema (Fact & 
 
 ---
 
-## 📸 **Project Screenshots**
+## 📸 Project Screenshots
 
 ### 1. AWS S3
-![S3](docs/01_s3.png)
+![S3](docs/01_AWS_s3.png)
 
 ### 2. Snowflake Overview
-![Snowflake](docs/02_snowflake_sidebar.png)
+![Snowflake](docs/02_Snowflake_side_panel.png)
 
 ### 3. STAGING Layer
-![Staging](docs/03_staging.png)
+![Staging](docs/03_Staging_example.png)
 
 ### 4. Bronze Layer
-![Bronze](docs/04_bronze.png)
+![Bronze](docs/04_Bronze_example.png)
 
 ### 5. Silver Layer
-![Silver](docs/05_silver.png)
+![Silver](docs/05_Silver_example.png)
 
 ### 6. Gold Layer
-![Gold](docs/06_gold.png)
+![Gold](docs/06_Gold_Fact_table.png)
