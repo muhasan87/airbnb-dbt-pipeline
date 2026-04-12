@@ -7,4 +7,14 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
+
+# VS Code
+.vscode/
+
+# dbt
+target/
+logs/
+
+# OS files
+.DS_Store
