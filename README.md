@@ -39,6 +39,8 @@ The project supports both a One Big Table (OBT) and a Star Schema (Fact & Dimens
 
 📊 Data Flow
 
-AWS S3 → Snowflake (STAGING) → Bronze → Silver → Gold
-                                                    ├── OBT
-                                                    └── Star Schema
+AWS S3 → Snowflake (STAGING) → Bronze → Silver → Gold  
+
+Gold layer outputs:
+- OBT (One Big Table)
+- Star Schema (Fact + Dimension tables)
